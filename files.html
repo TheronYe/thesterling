@@ -14,9 +14,7 @@
     .files-hero{min-height:72svh;display:grid;align-items:end;padding:150px 0 80px;background:var(--cream)}.eyebrow{margin:0 0 14px;color:var(--teal);font-size:12px;letter-spacing:.26em;text-transform:uppercase}.files-hero h1{max-width:900px;margin:0;font-family:var(--display);font-size:clamp(58px,10vw,142px);font-weight:400;line-height:.88}.files-hero p:last-child{max-width:560px;margin:34px 0 0;color:var(--muted);font-size:15px;line-height:1.9}
     .documents{padding:90px 0;background:var(--teal);color:#fff}.section-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:44px}.section-head h2{margin:0;font-family:var(--display);font-size:clamp(40px,5.2vw,70px);font-weight:400;line-height:1}.section-head p{max-width:400px;margin:0;opacity:.72;font-size:14px;line-height:1.9}.document-list{border-top:1px solid #ffffff4a}.document-item{display:grid;grid-template-columns:70px 1fr auto;gap:24px;align-items:center;min-height:112px;border-bottom:1px solid #ffffff4a;transition:background .25s ease,padding .25s ease}.document-item:not(.is-empty):hover{padding-inline:18px;background:#ffffff12}.document-index{font-size:12px;letter-spacing:.16em;opacity:.58}.document-title{font-family:var(--display);font-size:clamp(25px,3vw,38px)}.document-status{font-size:11px;letter-spacing:.14em;text-transform:uppercase;opacity:.65}.document-item.is-empty{cursor:default}.document-item:not(.is-empty) .document-status{opacity:1}
     .gallery{padding:100px 0 120px;background:#f8f7f3}.photo-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.photo-item{position:relative;aspect-ratio:4/3;margin:0;overflow:hidden;background:#c4cec4}.photo-item:nth-child(2){background:#d7c7a8}.photo-item:nth-child(3){background:#9fb5bc}.photo-item:nth-child(4){background:#c9b4b2}.photo-item:nth-child(5){background:#b8b9a7}.photo-item:nth-child(6){background:#8ea19d}.photo-item img{width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.035);transition:opacity .55s ease,transform .8s var(--ease)}.photo-item.has-image img{opacity:1;transform:none}.photo-item figcaption{position:absolute;left:16px;bottom:12px;padding:4px 8px;background:#fffffff0;color:var(--ink);font-size:10px;letter-spacing:.12em;text-transform:uppercase}.photo-item.has-image figcaption{background:#171918d9;color:#fff}
-    .contact-band{padding:72px 0 128px;background:var(--ink);color:#fff}.contact-inner{display:flex;align-items:center;justify-content:space-between;gap:28px}.contact-band p{margin:0 0 8px;opacity:.65;font-size:12px;letter-spacing:.14em;text-transform:uppercase}.contact-band a{font-family:var(--display);font-size:clamp(32px,5vw,64px)}
-    .reveal{opacity:0;transform:translateY(34px);transition:opacity .75s var(--ease),transform .75s var(--ease)}.reveal.is-visible{opacity:1;transform:none}
-    .dock{position:fixed;z-index:70;right:max(20px,3vw);bottom:max(18px,env(safe-area-inset-bottom));display:flex;gap:10px}.dock a{width:56px;height:56px;display:grid;place-items:center;border-radius:50%;color:#fff;background:#07c160;box-shadow:0 9px 24px #00000033;transition:transform .22s ease}.dock a:hover{transform:translateY(-4px)}.dock .wa{background:#25d366}.dock svg{width:28px;height:28px;fill:currentColor}
+    .contact-band{padding:72px 0 128px;background:var(--ink);color:#fff}.contact-inner{display:flex;align-items:center;justify-content:space-between;gap:28px}.contact-band p{margin:0 0 8px;opacity:.65;font-size:12px;letter-spacing:.14em;text-transform:uppercase}.contact-band a{display:flex;align-items:center;justify-content:center;width:64px;height:64px;border:1px solid rgba(255,255,255,.5);border-radius:50%;color:#fff;transition:background .25s ease,color .25s ease,transform .25s ease;}.contact-band a:hover{background:#fff;color:var(--ink);transform:translateY(-3px);}.contact-band a svg{width:30px;height:30px;display:block;}.dock{position:fixed;z-index:70;right:max(20px,3vw);bottom:max(18px,env(safe-area-inset-bottom));display:flex;gap:10px}.dock a{width:56px;height:56px;display:grid;place-items:center;border-radius:50%;color:#fff;background:#07c160;box-shadow:0 9px 24px #00000033;transition:transform .22s ease}.dock a:hover{transform:translateY(-4px)}.dock .wa{background:#25d366}.dock svg{width:28px;height:28px;fill:currentColor}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
     @media(max-width:760px){.topbar{padding:17px 18px}.top-logo{width:106px}.files-hero{min-height:64svh;padding:128px 0 60px}.files-hero h1{font-size:clamp(50px,16.5vw,78px)}.section-head,.contact-inner{display:block}.section-head p{margin-top:22px}.documents,.gallery{padding:72px 0}.document-item{grid-template-columns:40px 1fr;gap:12px;min-height:96px}.document-status{grid-column:2}.photo-grid{grid-template-columns:1fr 1fr;gap:10px}.contact-band{padding:64px 0 120px}.dock a{width:52px;height:52px}}
     @media(max-width:420px){.photo-grid{grid-template-columns:1fr}.document-title{font-size:25px}}
@@ -41,7 +39,30 @@
       <div class="shell reveal"><div class="section-head"><h2 id="gallery-title">Gallery</h2><p>Development and property photography</p></div><div class="photo-grid" id="photoGrid"></div></div>
     </section>
 
-    <section class="contact-band"><div class="shell contact-inner reveal"><div><p>Enquiry hotline</p><a href="tel:+85284939175">85284939175</a></div><a href="index.html#contact">Enquiries</a></div></section>
+    <section class="contact-band"><div class="shell contact-inner reveal"><div><p>查詢熱線 / Enquiry hotline</p><a class="contact-hotline"href="tel:+85284939175"aria-label="Call 85284939175"><svg viewBox="0 0 24 24"
+         width="28"
+         height="28"
+         fill="none"
+         stroke="currentColor"
+         stroke-width="2"
+         stroke-linecap="round"
+         stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2
+                 19.79 19.79 0 0 1-8.63-3.07
+                 19.5 19.5 0 0 1-6-6
+                 19.79 19.79 0 0 1-3.07-8.67
+                 A2 2 0 0 1 4.11 2h3
+                 a2 2 0 0 1 2 1.72
+                 c.12.89.33 1.76.61 2.6
+                 a2 2 0 0 1-.45 2.11L8.09 9.91
+                 a16 16 0 0 0 6 6
+                 l1.48-1.18
+                 a2 2 0 0 1 2.11-.45
+                 c.84.28 1.71.49 2.6.61
+                 A2 2 0 0 1 22 16.92z"/>
+      </svg>
+    </a>
+    </div><a href="index.html#contact">Enquiries</a></div></section>
   </main>
 
   <aside class="dock" aria-label="Contact links"><a class="wa" href="https://wa.me/85284939175?&amp;text=%E6%82%A8%E5%A5%BD%EF%BC%8C%E6%88%91%E6%83%B3%E7%99%BB%E8%A8%98%20The%20Sterling%20%E7%A4%BA%E7%AF%84%E5%96%AE%E4%BD%8D%E9%A0%90%E7%B4%84%E3%80%82%20%E3%80%90%E4%BE%86%E6%BA%90%EF%BC%9AThe%20Sterling%20%E5%AE%98%E7%B6%B2%E3%80%91" target="_blank" rel="noopener noreferrer" aria-label="Contact on WhatsApp"><svg viewBox="0 0 48 48"><path d="M24 5A19 19 0 0 0 7.7 33.8L5 43l9.5-2.5A19 19 0 1 0 24 5Zm0 3a16 16 0 1 1-7.7 30.1l-.5-.3-6.6 1.7 1.8-6.4-.3-.5A16 16 0 0 1 24 8Zm-7.8 7.8c-.5 0-1.1.2-1.5.6-.5.5-1.8 1.8-1.8 4.4 0 2.5 1.9 5 2.1 5.4.3.3 3.8 5.8 9.3 7.9 4.6 1.7 5.5 1.4 6.5 1.3 1-.2 3.2-1.3 3.6-2.7.5-1.4.5-2.7.3-3-.1-.3-.6-.4-1.3-.7l-3.7-1.8c-.5-.2-.9-.3-1.3.3l-1.7 2.1c-.3.5-.7.5-1.3.2a13.6 13.6 0 0 1-3.9-2.4 14.8 14.8 0 0 1-2.7-3.4c-.3-.6 0-.8.2-1.1l.9-1.1c.3-.3.3-.7.5-1 .1-.3 0-.7 0-1l-1.7-4.1c-.4-1-.9-.9-1.3-1h-1.2Z"/></svg></a></aside>
